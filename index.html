@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday {name}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="cursor-glow"></div>
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-brand">For <span data-name>{name}</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="message.html">Message</a></li>
+      <li><a href="surprise.html">Surprise</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <button id="music-toggle" class="music-toggle" title="Toggle music">♫</button>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <audio id="bg-music" loop></audio>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+
+    <!--
+      Her childhood photo. Replace the src below with your real image
+      (e.g. "photos/baby-photo.jpg") — keep it square-ish for the best fit.
+      The placeholder image is just a soft gradient so the layout still
+      looks complete until you swap it in.
+    -->
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-glow"></div>
+      <div class="hero-photo-ring"></div>
+      <div class="hero-photo-frame">
+        <img src="images\main.png"
+             alt="A small photo of her, years ago"
+             id="hero-photo">
+      </div>
+      <span class="hero-photo-sparkle s1">✨</span>
+      <span class="hero-photo-sparkle s2">✨</span>
+      <span class="hero-photo-sparkle s3">✨</span>
+    </div>
+    <p class="hero-photo-caption">a little one, full of dreams</p>
+
+    <div class="hero-eyebrow">a little something, just for you</div>
+    <h1 class="hero-title glow-text">
+      Happy Birthday<br>
+      <span class="hero-name" data-name>{name}</span>
+    </h1>
+    <p class="hero-subtitle">A small surprise made with lots of care, just to remind you how loved you are.</p>
+    <a href="gallery.html" class="cta-btn"><span>Click to Enter Surprise</span></a>
+
+    <div class="scroll-hint">
+      <span>scroll for a little more</span>
+      <span class="chevron">⌄</span>
+    </div>
+  </section>
+
+  <!-- ===== TIMELINE (extra) ===== -->
+  <section class="timeline-section">
+    <h2 class="timeline-heading">A Few Reasons to Celebrate You</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h4>Your kindness</h4>
+        <p>The quiet, easy way you make people feel comfortable around you.</p>
+      </div>
+      <div class="timeline-item">
+        <h4>Your laughter</h4>
+        <p>It has a way of turning ordinary moments into favorite memories.</p>
+      </div>
+      <div class="timeline-item">
+        <h4>Your strength</h4>
+        <p>How gracefully you carry hard days without losing your light.</p>
+      </div>
+      <div class="timeline-item">
+        <h4>Your presence</h4>
+        <p>Simply being you makes the people around you a little happier.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

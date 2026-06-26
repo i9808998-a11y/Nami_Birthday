@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise for {name}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="cursor-glow"></div>
+  <canvas id="particle-canvas"></canvas>
+  <canvas id="fireworks-canvas"></canvas>
+
+  <nav class="navbar">
+    <div class="nav-brand">For <span data-name>{name}</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="message.html">Message</a></li>
+      <li><a href="surprise.html">Surprise</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <button id="music-toggle" class="music-toggle" title="Toggle music">♫</button>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <audio id="bg-music" loop></audio>
+
+  <div class="page-content">
+    <section class="surprise-wrap">
+
+      <div class="surprise-pre" id="surprise-pre">
+        <!--
+          A small round photo of her — replace the src below with a real
+          photo (e.g. "photos/cute-photo.jpg") to make this page feel
+          personal too.
+        -->
+        <div class="hero-photo-wrap surprise-photo">
+          <div class="hero-photo-glow"></div>
+          <div class="hero-photo-ring"></div>
+          <div class="hero-photo-frame">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd98a'/%3E%3Cstop offset='1' stop-color='%23ff9ec7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='300' height='300' fill='url(%23g)'/%3E%3Ctext x='150' y='160' font-size='60' text-anchor='middle' fill='%23ffffff' font-family='sans-serif'%3E%E2%99%A5%3C/text%3E%3C/svg%3E"
+                 alt="A cute photo of her"
+                 id="surprise-photo">
+          </div>
+          <span class="hero-photo-sparkle s1">✨</span>
+          <span class="hero-photo-sparkle s2">✨</span>
+          <span class="hero-photo-sparkle s3">✨</span>
+        </div>
+
+        <h2 class="glow-text">One last surprise...</h2>
+        <p>Go on, you've earned it.</p>
+        <button class="surprise-btn" id="surprise-btn">Click for Surprise 🎁</button>
+      </div>
+
+      <div class="surprise-reveal" id="surprise-reveal">
+        <!--
+          A round photo to sit beside the cake reveal — replace the src
+          below with a real photo (e.g. "photos/cute-photo.jpg").
+        -->
+        <div class="hero-photo-wrap surprise-photo reveal-photo">
+          <div class="hero-photo-glow"></div>
+          <div class="hero-photo-ring"></div>
+          <div class="hero-photo-frame">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd6e8'/%3E%3Cstop offset='1' stop-color='%23ffd98a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='300' height='300' fill='url(%23g)'/%3E%3Ctext x='150' y='160' font-size='60' text-anchor='middle' fill='%23ffffff' font-family='sans-serif'%3E%E2%99%A5%3C/text%3E%3C/svg%3E"
+                 alt="A cute photo of her"
+                 id="reveal-photo">
+          </div>
+          <span class="hero-photo-sparkle s1">✨</span>
+          <span class="hero-photo-sparkle s2">✨</span>
+          <span class="hero-photo-sparkle s3">✨</span>
+        </div>
+
+        <div class="cake">
+          <div class="candle"><div class="flame"></div></div>
+          <div class="cake-layer top"></div>
+          <div class="cake-layer bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <h1 class="final-message">Happy Birthday ❤️</h1>
+        <p class="final-sub">Stay happy always, <span data-name>{name}</span>.</p>
+        <a href="index.html" class="home-link">back to the beginning</a>
+      </div>
+
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

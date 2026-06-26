@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Message For {name}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="cursor-glow"></div>
+  <canvas id="particle-canvas"></canvas>
+
+  <nav class="navbar">
+    <div class="nav-brand">For <span data-name>{name}</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="message.html">Message</a></li>
+      <li><a href="surprise.html">Surprise</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <button id="music-toggle" class="music-toggle" title="Toggle music">♫</button>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <audio id="bg-music" loop></audio>
+
+  <div class="page-content">
+    <section class="message-wrap">
+      <h1 class="message-title glow-text">A Little Note</h1>
+      <p class="message-wait-hint" id="message-wait-hint">take a breath, let it unfold slowly 💌</p>
+      <div class="message-stream" id="message-stream"></div>
+
+      <div class="message-final" id="message-final">
+        <a href="surprise.html" class="cta-btn"><span>One More Thing →</span></a>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

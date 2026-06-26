@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — {name}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="cursor-glow"></div>
+  <canvas id="particle-canvas"></canvas>
+
+  <nav class="navbar">
+    <div class="nav-brand">For <span data-name>{name}</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="message.html">Message</a></li>
+      <li><a href="surprise.html">Surprise</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <button id="music-toggle" class="music-toggle" title="Toggle music">♫</button>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <audio id="bg-music" loop></audio>
+
+  <div class="page-content">
+    <header class="gallery-header">
+      <h1 class="glow-text">Little Moments</h1>
+      <p>A few memories worth smiling about</p>
+      <p class="gallery-hint">✨ tap any photo to read the little quote behind it ✨</p>
+    </header>
+
+    <!--
+      Replace the image src values below with her real photos.
+      Keep the same folder, e.g. "photos/photo1.jpg", and update the
+      data-caption text on each .gallery-item to match.
+    -->
+    <div class="gallery-grid">
+
+      <div class="gallery-item" data-caption="That golden afternoon we didn't want to end">
+        <img src="images\gallery1.png">
+        <div class="gallery-caption">That golden afternoon we didn't want to end</div>
+      </div>
+
+      <div class="gallery-item" data-caption="The trip that gave us a hundred stories">
+        <img src="images\gallery2.png">
+        <div class="gallery-caption">The trip that gave us a hundred stories</div>
+      </div>
+
+      <div class="gallery-item" data-caption="Your laugh, mid-sentence, impossible to forget">
+        <img src="images\gallery3.png">
+        <div class="gallery-caption">Your laugh, mid-sentence, impossible to forget</div>
+      </div>
+
+      <div class="gallery-item" data-caption="A quiet evening, the best kind of plans">
+        <img src="images\gallery4.png">
+        <div class="gallery-caption">A quiet evening, the best kind of plans</div>
+      </div>
+
+      <div class="gallery-item" data-caption="Celebrating the small wins, just like always">
+        <img src="images\gallery5.png">
+        <div class="gallery-caption">Celebrating the small wins, just like always</div>
+      </div>
+
+      <div class="gallery-item" data-caption="Always the brightest one in the room">
+        <img src="images\gallery6.png">
+        <div class="gallery-caption">Always the brightest one in the room</div>
+      </div>
+
+    </div>
+
+    <div class="gallery-cta">
+      <a href="message.html" class="cta-btn"><span>A Message For You →</span></a>
+    </div>
+  </div>
+
+  <!-- ===== MODAL ===== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <button class="modal-nav modal-prev" id="modal-prev">‹</button>
+    <div class="modal-box" id="modal-box">
+      <img id="modal-img" src="" alt="Memory preview">
+      <p class="modal-caption" id="modal-caption"></p>
+    </div>
+    <div class="modal-end" id="modal-end">
+      <p class="modal-end-text">That's all the little moments...<br>but there's one more thing.</p>
+      <a href="message.html" class="cta-btn"><span>A Message For You →</span></a>
+    </div>
+    <button class="modal-nav modal-next" id="modal-next">›</button>
+    <button class="modal-close" id="modal-close">✕</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
